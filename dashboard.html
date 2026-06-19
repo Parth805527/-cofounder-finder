@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | CoFounder Finder</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+  <div class="dashboard-layout">
+
+    <aside class="sidebar">
+      <div class="logo">CoFounder<span>Finder</span></div>
+
+      <div class="user-mini">
+       <img class="avatar" id="dashboardPhoto" src="https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png" alt="User Photo">
+        <h3 id="sideUserName">User</h3>
+        <p id="sideUserRole">Founder</p>
+      </div>
+
+      <nav class="side-nav">
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="profile.html">My Profile</a>
+        <a href="post-idea.html">Post Idea</a>
+        <a href="ideas.html">Browse Ideas</a>
+        <a href="favorites.html">Saved Ideas</a>
+        <a href="my-ideas.html">My Ideas</a>
+       <a href="messages.html">
+Messages
+<span id="messageCount">0</span>
+</a>
+           <a href="notifications.html">
+Notifications
+<span id="notificationCount">0</span>
+</a>
+     <button onclick="toggleTheme()" class="theme-btn">🌙 Dark Mode</button>
+      </nav>
+
+     
+    </aside>
+
+    <main class="main-content">
+
+      <section class="top-bar">
+        <div>
+          <h1>Welcome, <span id="userName">User</span> 👋</h1>
+          <p>Manage your profile, startup ideas, and co-founder matches.</p>
+        </div>
+
+       <div class="top-actions">
+    <a href="post-idea.html" class="top-btn">+ Post Idea</a>
+
+    <button class="logout-btn" onclick="logoutUser()">
+        Logout
+    </button>
+</div>
+      </section>
+
+      <section class="stats-grid">
+        <div class="stat-card">
+          <h2>0</h2>
+          <p>Ideas Posted</p>
+        </div>
+
+        <div class="stat-card">
+          <h2>0</h2>
+          <p>Saved Ideas</p>
+        </div>
+
+        <div class="stat-card">
+          <h2>0</h2>
+          <p>Matches</p>
+        </div>
+      </section>
+
+      <section class="action-grid">
+        <a href="profile.html" class="action-card">
+          <h3>Complete Profile</h3>
+          <p>Add skills, experience, location, and portfolio links.</p>
+        </a>
+
+        <a href="post-idea.html" class="action-card">
+          <h3>Post Startup Idea</h3>
+          <p>Share your idea and find the right co-founder.</p>
+        </a>
+
+        <a href="ideas.html" class="action-card">
+          <h3>Browse Startup Ideas</h3>
+          <p>Explore ideas posted by founders and teams.</p>
+        </a>
+
+        <a href="favorites.html" class="action-card">
+          <h3>Saved Ideas</h3>
+          <p>View ideas you saved for later collaboration.</p>
+        </a>
+      </section>
+
+    </main>
+
+  </div>
+
+  <script src="storage.js"></script>
+  <script src="dashboard.js"></script>
+<script src="theme.js"></script>
+<script src="badges.js"></script>
+</body>
+</html>

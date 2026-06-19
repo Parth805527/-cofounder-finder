@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browse Ideas | CoFounder Finder</title>
+  <link rel="stylesheet" href="ideas.css">
+</head>
+<body>
+
+  <div class="ideas-layout">
+
+    <aside class="sidebar">
+      <div class="logo">CoFounder<span>Finder</span></div>
+
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="profile.html">My Profile</a>
+        <a href="post-idea.html">Post Idea</a>
+        <a href="ideas.html" class="active">Browse Ideas</a>
+        <a href="favorites.html">Saved Ideas</a>
+        <a href="my-ideas.html">My Ideas</a>
+      <a href="messages.html">
+Messages
+<span id="messageCount">0</span>
+</a>
+           <a href="notifications.html">
+Notifications
+<span id="notificationCount">0</span>
+</a>
+             <button onclick="toggleTheme()" class="theme-btn">🌙 Dark Mode</button>
+      </nav>
+     
+    </aside>
+
+    <main class="ideas-main">
+
+      <div class="top-bar">
+        <div>
+          <h1>Browse Startup Ideas</h1>
+          <p>Find founders, ideas, and teams you can join.</p>
+        </div>
+
+        <button onclick="logoutUser()">Logout</button>
+      </div>
+
+      <div class="filter-box">
+        <input type="text" id="searchInput" placeholder="Search by title, skills, category...">
+
+        <select id="categoryFilter">
+          <option value="">All Categories</option>
+          <option>AI</option>
+          <option>FinTech</option>
+          <option>EdTech</option>
+          <option>HealthTech</option>
+          <option>E-commerce</option>
+          <option>SaaS</option>
+          <option>Gaming</option>
+          <option>Other</option>
+        </select>
+
+        <select id="roleFilter">
+          <option value="">All Roles</option>
+          <option>Tech Co-Founder</option>
+          <option>Marketing Co-Founder</option>
+          <option>Business Co-Founder</option>
+          <option>Designer Co-Founder</option>
+          <option>Investor</option>
+          <option>Mentor</option>
+        </select>
+      </div>
+
+      <div class="ideas-grid" id="ideasContainer">
+        <!-- Ideas will show here using JavaScript -->
+      </div>
+
+    </main>
+
+  </div>
+
+ <script type="module" src="ideas.js"></script>
+<script src="theme.js"></script>
+<script src="badges.js"></script>
+</body>
+</html>

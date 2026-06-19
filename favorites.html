@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saved Ideas | CoFounder Finder</title>
+  <link rel="stylesheet" href="favorites.css">
+</head>
+<body>
+
+  <div class="favorites-layout">
+
+    <aside class="sidebar">
+      <div class="logo">CoFounder<span>Finder</span></div>
+
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="profile.html">My Profile</a>
+        <a href="post-idea.html">Post Idea</a>
+        <a href="ideas.html">Browse Ideas</a>
+        <a href="favorites.html" class="active">Saved Ideas</a>
+        <a href="my-ideas.html">My Ideas</a>
+      <a href="messages.html">
+Messages
+<span id="messageCount">0</span>
+</a>
+          <a href="notifications.html">
+Notifications
+<span id="notificationCount">0</span>
+</a>
+             <button onclick="toggleTheme()" class="theme-btn">🌙 Dark Mode</button>
+      </nav>
+   
+    </aside>
+
+    <main class="favorites-main">
+
+      <div class="top-bar">
+        <div>
+          <h1>Saved Ideas</h1>
+          <p>All startup ideas you saved for later.</p>
+        </div>
+
+        <button onclick="logoutUser()">Logout</button>
+      </div>
+
+      <div class="ideas-grid" id="favoritesContainer"></div>
+
+    </main>
+
+  </div>
+
+  <script src="storage.js"></script>
+  <script src="favorites.js"></script>
+<script src="theme.js"></script>
+<script src="badges.js"></script>
+</body>
+</html>

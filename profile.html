@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile | CoFounder Finder</title>
+  <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+
+  <div class="profile-layout">
+
+    <aside class="sidebar">
+      <div class="logo">CoFounder<span>Finder</span></div>
+
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="profile.html" class="active">My Profile</a>
+        <a href="post-idea.html">Post Idea</a>
+        <a href="ideas.html">Browse Ideas</a>
+        <a href="favorites.html">Saved Ideas</a>
+        <a href="my-ideas.html">My Ideas</a>
+       <a href="messages.html">
+Messages
+<span id="messageCount">0</span>
+</a>
+          <a href="notifications.html">
+Notifications
+<span id="notificationCount">0</span>
+</a>
+             <button onclick="toggleTheme()" class="theme-btn">🌙 Dark Mode</button>
+      </nav>
+       
+    </aside>
+
+    <main class="profile-main">
+
+      <div class="top-bar">
+        <div>
+          <h1>Complete Your Profile</h1>
+          <p>This helps others know your skills and startup interests.</p>
+        </div>
+
+        <button onclick="logoutUser()">Logout</button>
+      </div>
+
+      <form class="profile-form">
+
+        <div class="photo-box">
+  <img id="profilePreview" src="https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png" alt="Profile Photo">
+  <input type="file" id="profilePhoto" accept="image/*">
+</div>
+
+        <div class="form-grid">
+          <div>
+            <label>Full Name</label>
+            <input type="text" id="fullName" placeholder="Enter full name">
+          </div>
+
+          <div>
+            <label>Role</label>
+            <select id="role">
+              <option>Founder</option>
+              <option>Developer</option>
+              <option>Designer</option>
+              <option>Marketer</option>
+              <option>Investor</option>
+              <option>Mentor</option>
+            </select>
+          </div>
+
+          <div>
+            <label>Location</label>
+            <input type="text" id="location" placeholder="Example: India">
+          </div>
+
+          <div>
+            <label>Experience</label>
+            <input type="text" id="experience" placeholder="Example: 2 years">
+          </div>
+        </div>
+
+        <label>Skills</label>
+        <input type="text" id="skills" placeholder="Example: HTML, CSS, JavaScript, Marketing">
+
+        <label>Bio</label>
+        <textarea id="bio" placeholder="Write about yourself..."></textarea>
+
+        <div class="form-grid">
+          <div>
+            <label>LinkedIn URL</label>
+            <input type="url" id="linkedin" placeholder="https://linkedin.com/in/username">
+          </div>
+
+          <div>
+            <label>GitHub URL</label>
+            <input type="url" id="github" placeholder="https://github.com/username">
+          </div>
+        </div>
+
+        <label>Portfolio URL</label>
+        <input type="url" id="portfolio" placeholder="https://yourwebsite.com">
+
+        <button type="submit" class="save-btn">Save Profile</button>
+
+      </form>
+
+    </main>
+
+  </div>
+
+  <script src="storage.js"></script>
+  <script src="profile.js"></script>
+<script src="theme.js"></script>
+<script src="badges.js"></script>
+</body>
+</html>

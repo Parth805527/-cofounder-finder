@@ -1,0 +1,263 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f7f8ff;
+  color: #101633;
+}
+
+.myideas-layout {
+  min-height: 100vh;
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 270px;
+  background: white;
+  padding: 28px;
+  box-shadow: 5px 0 25px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 800;
+  margin-bottom: 40px;
+}
+
+.logo span {
+  color: #5b4bff;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebar nav a {
+  text-decoration: none;
+  color: #101633;
+  padding: 14px 16px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.sidebar nav a:hover,
+.sidebar nav .active {
+  background: #5b4bff;
+  color: white;
+}
+
+/* Main */
+.myideas-main {
+  flex: 1;
+  padding: 35px;
+}
+
+.top-bar {
+  background: linear-gradient(135deg, #5b4bff, #8e6bff);
+  color: white;
+  padding: 35px;
+  border-radius: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.top-bar h1 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.top-bar button {
+  padding: 13px 24px;
+  border: none;
+  border-radius: 12px;
+  background: white;
+  color: #5b4bff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Cards */
+.ideas-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.idea-card {
+  background: white;
+  padding: 28px;
+  border-radius: 22px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.06);
+}
+
+.idea-card h3 {
+  color: #5b4bff;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.idea-card p {
+  color: #555b7a;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.badge {
+  display: inline-block;
+  background: #f0efff;
+  color: #5b4bff;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.card-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.card-buttons a,
+.card-buttons button {
+  flex: 1;
+  text-align: center;
+  text-decoration: none;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.view-btn {
+  background: #5b4bff;
+  color: white;
+}
+
+.edit-btn {
+  background: #f0efff;
+  color: #5b4bff;
+}
+
+.delete-btn {
+  background: #101633;
+  color: white;
+}
+
+.empty-msg {
+  grid-column: 1 / -1;
+  background: white;
+  padding: 35px;
+  border-radius: 20px;
+  text-align: center;
+  color: #555b7a;
+}
+
+/* Mobile */
+@media (max-width: 1000px) {
+  .ideas-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 750px) {
+  .myideas-layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .myideas-main {
+    padding: 25px;
+  }
+
+  .top-bar {
+    flex-direction: column;
+    gap: 18px;
+    text-align: center;
+  }
+
+  .ideas-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.theme-btn {
+  border: none;
+  background: #f0efff;
+  color: #5b4bff;
+  padding: 14px 16px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: left;
+}
+
+body.dark-mode {
+  background: #0f1220;
+  color: #ffffff;
+}
+
+body.dark-mode .sidebar,
+body.dark-mode .profile-form,
+body.dark-mode .idea-form,
+body.dark-mode .edit-form,
+body.dark-mode .dash-card,
+body.dark-mode .action-card,
+body.dark-mode .stat-card,
+body.dark-mode .idea-card,
+body.dark-mode .detail-card,
+body.dark-mode .profile-card,
+body.dark-mode .message-card,
+body.dark-mode .notification-card,
+body.dark-mode .empty-msg,
+body.dark-mode .filter-box,
+body.dark-mode .info-box {
+  background: #181c2f;
+  color: #ffffff;
+}
+
+body.dark-mode a,
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode p,
+body.dark-mode label {
+  color: #ffffff;
+}
+
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode textarea {
+  background: #111527;
+  color: #ffffff;
+  border-color: #30364f;
+}
+
+body.dark-mode .theme-btn {
+  background: #5b4bff;
+  color: white;
+}
+#messageCount,
+#notificationCount{
+background:#ff4d4d;
+color:white;
+padding:2px 8px;
+border-radius:20px;
+font-size:12px;
+margin-left:8px;
+font-weight:bold;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Messages | CoFounder Finder</title>
+  <link rel="stylesheet" href="messages.css">
+</head>
+<body>
+
+  <div class="messages-layout">
+
+    <aside class="sidebar">
+      <div class="logo">CoFounder<span>Finder</span></div>
+
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="profile.html">My Profile</a>
+        <a href="post-idea.html">Post Idea</a>
+        <a href="ideas.html">Browse Ideas</a>
+        <a href="favorites.html">Saved Ideas</a>
+        <a href="my-ideas.html">My Ideas</a>
+        <a href="messages.html">
+Messages
+<span id="messageCount">0</span>
+</a>
+         <a href="notifications.html">
+Notifications
+<span id="notificationCount">0</span>
+</a>
+             <button onclick="toggleTheme()" class="theme-btn">🌙 Dark Mode</button>
+      </nav>
+  
+    </aside>
+
+    <main class="messages-main">
+
+      <div class="top-bar">
+        <div>
+          <h1>Messages</h1>
+          <p>Contact requests from founders and co-founders.</p>
+        </div>
+
+        <button onclick="logoutUser()">Logout</button>
+      </div>
+
+      <div id="messagesContainer" class="messages-container"></div>
+
+    </main>
+
+  </div>
+
+  <script src="storage.js"></script>
+  <script src="messages.js"></script>
+<script src="theme.js"></script>
+<script src="badges.js"></script>
+</body>
+</html>
